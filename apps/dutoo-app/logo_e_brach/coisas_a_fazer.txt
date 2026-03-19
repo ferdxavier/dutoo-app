@@ -1,0 +1,1 @@
+Bloquear a tela do celular quando estiver processando

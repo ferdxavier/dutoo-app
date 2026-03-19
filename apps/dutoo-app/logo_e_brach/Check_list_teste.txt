@@ -1,0 +1,14 @@
+Imprimir documento da viagem
+pesquisa pendentes
+pesquisa  emitidas
+pesquisa todas
+Transferir adicionar (mesclar)
+Transferir sobrescrever
+alterar
+remover
+excluir todos
+adicionar 1
+alterar data e hora
+alterar qtde passageiros
+alterar motoristas
+
